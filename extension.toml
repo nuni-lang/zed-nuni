@@ -1,0 +1,15 @@
+id = "nuni"
+name = "Nuni"
+version = "0.1.0"
+schema_version = 1
+authors = ["Gabriel Vaquer"]
+description = "Nuni support."
+repository = "https://github.com/nuni-lang/zed-nuni"
+
+[grammars.nuni]
+repository = "https://github.com/nuni-lang/tree-sitter-nuni"
+rev = "6d70db18b56527a4dc19b365d083ff0a60be60cb"
+
+[language_servers.nuni]
+name = "Nuni"
+languages = ["Nuni"]
