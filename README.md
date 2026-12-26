@@ -6,7 +6,7 @@ Colors, outline, indentation and the language server of [nuni](https://github.co
 The language server is the compiler, `nuni lsp`. It is taken from the path, or from the settings:
 
 ```json
-{ "lsp": { "nuni": { "binary": { "path": "/path/to/nuni" } } } }
+{ "lsp": { "nuni": { "binary": { "path": "/path/to/nuni", "arguments": ["lsp"] } } } }
 ```
 
 ## Working on it
