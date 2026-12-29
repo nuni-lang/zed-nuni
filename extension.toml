@@ -8,7 +8,7 @@ repository = "https://github.com/nuni-lang/zed-nuni"
 
 [grammars.nuni]
 repository = "https://github.com/nuni-lang/tree-sitter-nuni"
-rev = "ba1eb1c8df7c2395eed550a944f468b469e86b3a"
+rev = "84e35ac24bdb2c8e786b71fe6d48cbc2b08e465e"
 
 [language_servers.nuni]
 name = "Nuni"
